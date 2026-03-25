@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrés Tapia | Portafolio</title>
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #1e293b, #020617);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #cbd5f5;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 22px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 14px;
+            transition: 0.3s;
+            border: 1px solid #334155;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            background: #334155;
+        }
+
+        .skills img {
+            margin: 6px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #020617;
+        }
+
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>👋 Andrés Tapia</h1>
+    <p class="subtitle">🎧 Técnico Electrónico | 💻 Desarrollo | ⚙️ Automatización</p>
+    <p>📍 Viña del Mar, Chile</p>
+    <a class="btn" href="https://github.com/atapiaop-lgtm" target="_blank">
+        <i class="fab fa-github"></i> Ver GitHub
+    </a>
+</header>
+
+<section class="container">
+    <h2>🚀 Sobre mí</h2>
+    <p>
+        Técnico electrónico con experiencia en <b>hardware, audio profesional y sistemas computacionales</b>,
+        actualmente orientando mi carrera hacia el desarrollo de software y soluciones tecnológicas.
+    </p>
+
+    <ul>
+        <li>🔧 Electrónica y sistemas físicos</li>
+        <li>💻 Computación y mantenimiento avanzado</li>
+        <li>⚙️ Automatización de procesos</li>
+        <li>🎛️ Procesamiento de audio profesional</li>
+    </ul>
+
+    <p>Mi enfoque actual está en integrar estas áreas con desarrollo de software.</p>
+</section>
+
+<section class="container">
+    <h2>🛠️ Tecnologías</h2>
+    <div class="skills">
+        <img src="https://img.shields.io/badge/Kotlin-ED8B00?style=for-the-badge&logo=kotlin&logoColor=white">
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+        <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white">
+    </div>
+
+    <p><b>🧠 Actualmente aprendiendo:</b></p>
+    <ul>
+        <li>Desarrollo Android avanzado</li>
+        <li>Arquitectura MVVM</li>
+        <li>Integración de APIs</li>
+    </ul>
+</section>
+
+<section class="container">
+    <h2>📂 Proyectos destacados</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>📱 Zoológico App</h3>
+            <p>Aplicación Android en Kotlin con arquitectura MVVM y base de datos Room.</p>
+            <a href="https://github.com/atapiaop-lgtm/Zoologico" target="_blank">Ver proyecto →</a>
+        </div>
+
+        <div class="card">
+            <h3>⬇️ Descargador de Imágenes</h3>
+            <p>Sistema Android con conexión a API y gestor de descargas. Utilizado para validación de identidad.</p>
+            <a href="https://github.com/atapiaop-lgtm/SimulacionDescargaMejorado" target="_blank">Ver proyecto →</a>
+        </div>
+
+        <div class="card">
+            <h3>📘 Pokedex</h3>
+            <p>Aplicación Android con arquitectura MVVM y manejo de datos con Room.</p>
+            <a href="https://github.com/atapiaop-lgtm/Pokedex" target="_blank">Ver proyecto →</a>
+        </div>
+
+    </div>
+
+    <p style="margin-top:20px;">
+        👉 <a href="https://github.com/atapiaop-lgtm" target="_blank">Ver todos mis proyectos</a>
+    </p>
+</section>
+
+<section class="container">
+    <h2>🧩 Experiencia</h2>
+
+    <div class="card">
+        <h3>🏭 Stam Audio Engineering</h3>
+        <ul>
+            <li>Ensamblaje electrónico (SMD, thru-hole)</li>
+            <li>Calibración y análisis de audio</li>
+            <li>Integración de sistemas electrónicos</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>🎙️ Casa Almendral</h3>
+        <ul>
+            <li>Grabación de más de 30 proyectos musicales</li>
+            <li>Manejo de DAWs y microfonía</li>
+            <li>Acústica aplicada</li>
+        </ul>
+    </div>
+</section>
+
+<section class="container">
+    <h2>🎯 En qué estoy trabajando</h2>
+    <ul>
+        <li>📱 Desarrollo Android</li>
+        <li>🔗 Integración hardware + software</li>
+        <li>🧠 Mejora continua en programación</li>
+    </ul>
+</section>
+
+<section class="container">
+    <h2>🌐 Contacto</h2>
+    <p><i class="fas fa-envelope"></i> <a href="mailto:a.tapia.op@gmail.com">a.tapia.op@gmail.com</a></p>
+    <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/andres-tapia-895908107/" target="_blank">LinkedIn</a></p>
+</section>
+
+<section class="container">
+    <h2>⚡ Extra</h2>
+    <p>🎸 Músico activo — <b>Morfogénesis</b></p>
+    <p>🖥️ Apasionado por hardware, audio y tecnología</p>
+</section>
+
+<footer>
+    <p>💡 Buscando oportunidades en desarrollo de software o roles híbridos hardware/software</p>
+    <p>© 2026 Andrés Tapia</p>
+</footer>
+
+</body>
+</html>
